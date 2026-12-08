@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "medicaltreatments",
+  "version": "${version}",
+  "name": "Disabilities: Medical Treatments",
+  "description": "Craftable support items that remove matching Handicap gameplay effects.",
+  "authors": [
+    "OpenAI"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.medicaltreatments.MedicalTreatments"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "handicap": "1.7.0"
+  }
+}
